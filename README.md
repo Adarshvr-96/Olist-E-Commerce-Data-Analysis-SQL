@@ -1,4 +1,5 @@
 # 🛒 Olist E-Commerce SQL Analysis
+### Dataset: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
 
 ## 📌 Project Overview
 This project analyzes the *Olist Brazilian E-Commerce Public Dataset* using SQL Server Management Studio (SSMS) and T-SQL.  
