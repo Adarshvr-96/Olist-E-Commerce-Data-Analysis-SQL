@@ -7,6 +7,11 @@ The goal is to extract actionable business insights from real transactional data
 
 Over the course of this analysis, I solved *15 real-world business problems*, ranging from beginner-friendly queries to advanced SQL challenges involving multiple joins, subqueries, date calculations, and aggregations.
 
+
+---
+## Database Diagram
+<img width="1416" height="896" alt="Image" src="https://github.com/user-attachments/assets/f032ad5e-7855-4575-8105-54aca9acbf2e" />
+
 ---
 
 ## 📂 Dataset Description
